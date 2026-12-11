@@ -42,6 +42,12 @@
   "source": "深交所互动易"
  },
  {
+  "stock_code": "000625",
+  "stock_name": "长安汽车",
+  "qa_count": 150,
+  "source": "深交所互动易"
+ },
+ {
   "stock_code": "000725",
   "stock_name": "京东方Ａ",
   "qa_count": 149,
@@ -60,12 +66,6 @@
   "source": "深交所互动易"
  },
  {
-  "stock_code": "000625",
-  "stock_name": "长安汽车",
-  "qa_count": 147,
-  "source": "深交所互动易"
- },
- {
   "stock_code": "600771",
   "stock_name": "600771",
   "qa_count": 146,
@@ -78,6 +78,12 @@
   "source": "上证e互动"
  },
  {
+  "stock_code": "000713",
+  "stock_name": "国投丰乐",
+  "qa_count": 144,
+  "source": "深交所互动易"
+ },
+ {
   "stock_code": "002179",
   "stock_name": "中航光电",
   "qa_count": 144,
@@ -88,12 +94,6 @@
   "stock_name": "600449",
   "qa_count": 143,
   "source": "上证e互动"
- },
- {
-  "stock_code": "000713",
-  "stock_name": "国投丰乐",
-  "qa_count": 141,
-  "source": "深交所互动易"
  },
  {
   "stock_code": "600420",
