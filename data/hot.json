@@ -30,6 +30,12 @@
   "source": "深交所互动易"
  },
  {
+  "stock_code": "000625",
+  "stock_name": "长安汽车",
+  "qa_count": 155,
+  "source": "深交所互动易"
+ },
+ {
   "stock_code": "301308",
   "stock_name": "江波龙",
   "qa_count": 154,
@@ -45,12 +51,6 @@
   "stock_code": "002230",
   "stock_name": "科大讯飞",
   "qa_count": 152,
-  "source": "深交所互动易"
- },
- {
-  "stock_code": "000625",
-  "stock_name": "长安汽车",
-  "qa_count": 151,
   "source": "深交所互动易"
  },
  {
