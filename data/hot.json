@@ -8,13 +8,19 @@
  {
   "stock_code": "300857",
   "stock_name": "协创数据",
-  "qa_count": 241,
+  "qa_count": 245,
   "source": "深交所互动易"
  },
  {
   "stock_code": "000988",
   "stock_name": "华工科技",
   "qa_count": 166,
+  "source": "深交所互动易"
+ },
+ {
+  "stock_code": "000625",
+  "stock_name": "长安汽车",
+  "qa_count": 157,
   "source": "深交所互动易"
  },
  {
@@ -27,12 +33,6 @@
   "stock_code": "300223",
   "stock_name": "北京君正",
   "qa_count": 156,
-  "source": "深交所互动易"
- },
- {
-  "stock_code": "000625",
-  "stock_name": "长安汽车",
-  "qa_count": 155,
   "source": "深交所互动易"
  },
  {
