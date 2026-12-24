@@ -36,15 +36,15 @@
   "source": "深交所互动易"
  },
  {
-  "stock_code": "300223",
-  "stock_name": "北京君正",
+  "stock_code": "301308",
+  "stock_name": "江波龙",
   "qa_count": 156,
   "source": "深交所互动易"
  },
  {
-  "stock_code": "301308",
-  "stock_name": "江波龙",
-  "qa_count": 155,
+  "stock_code": "300223",
+  "stock_name": "北京君正",
+  "qa_count": 156,
   "source": "深交所互动易"
  },
  {
@@ -68,7 +68,7 @@
  {
   "stock_code": "300975",
   "stock_name": "商络电子",
-  "qa_count": 150,
+  "qa_count": 151,
   "source": "深交所互动易"
  },
  {
@@ -108,15 +108,15 @@
   "source": "上证e互动"
  },
  {
+  "stock_code": "300136",
+  "stock_name": "信维通信",
+  "qa_count": 135,
+  "source": "深交所互动易"
+ },
+ {
   "stock_code": "000938",
   "stock_name": "紫光股份",
   "qa_count": 134,
   "source": "深交所互动易"
- },
- {
-  "stock_code": "600416",
-  "stock_name": "600416",
-  "qa_count": 129,
-  "source": "上证e互动"
  }
 ]
