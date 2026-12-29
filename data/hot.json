@@ -1,20 +1,26 @@
 [
  {
+  "stock_code": "300857",
+  "stock_name": "协创数据",
+  "qa_count": 251,
+  "source": "深交所互动易"
+ },
+ {
   "stock_code": "000932",
   "stock_name": "华菱钢铁",
   "qa_count": 247,
   "source": "深交所互动易"
  },
  {
-  "stock_code": "300857",
-  "stock_name": "协创数据",
-  "qa_count": 246,
-  "source": "深交所互动易"
- },
- {
   "stock_code": "000988",
   "stock_name": "华工科技",
   "qa_count": 166,
+  "source": "深交所互动易"
+ },
+ {
+  "stock_code": "300223",
+  "stock_name": "北京君正",
+  "qa_count": 159,
   "source": "深交所互动易"
  },
  {
@@ -50,12 +56,6 @@
  {
   "stock_code": "301308",
   "stock_name": "江波龙",
-  "qa_count": 156,
-  "source": "深交所互动易"
- },
- {
-  "stock_code": "300223",
-  "stock_name": "北京君正",
   "qa_count": 156,
   "source": "深交所互动易"
  },
